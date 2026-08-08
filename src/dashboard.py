@@ -1,4 +1,4 @@
-﻿
+
 import streamlit as st
 
 import pandas as pd
@@ -23,7 +23,7 @@ tab1, tab2 = st.tabs(["Patient Risk Explorer", "Data Insights (EDA)"])
 
 with tab1:
 
-    df = pd.read_csv("../outputs/patient_summaries_with_ai.csv")
+    df = pd.read_csv("outputs/patient_summaries_with_ai.csv")
 
 
 
@@ -121,7 +121,7 @@ with tab2:
 
     for filename, caption in chart_files.items():
 
-        path = os.path.join("..", "outputs", filename)
+        path = os.path.join("outputs", filename)
 
         if os.path.exists(path):
 
